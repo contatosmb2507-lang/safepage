@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clique aqui</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(ellipse at center, #2a0a1a 0%, #1a0010 60%, #0d0008 100%);
+    }
+
+    .btn {
+      padding: 18px 48px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      background: linear-gradient(135deg, #ff3d8b, #e0006e);
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      position: relative;
+      animation: glow-pulse 2.5s ease-in-out infinite;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.04);
+    }
+
+    @keyframes glow-pulse {
+      0%, 100% {
+        box-shadow:
+          0 0 6px 2px rgba(255, 80, 160, 0.15),
+          0 0 14px 4px rgba(255, 80, 160, 0.08);
+      }
+      50% {
+        box-shadow:
+          0 0 18px 6px rgba(255, 80, 160, 0.35),
+          0 0 36px 12px rgba(255, 80, 160, 0.15);
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="btn" id="x">Clique aqui para acessar</button>
+  <script>
+    (function(){
+      var _0=atob('aHR0cHM6Ly9yYXlzc2FkdWFydGUudmVyY2VsLmFwcC8=');
+      document.getElementById('x').addEventListener('click',function(){
+        var a=document.createElement('a');
+        a.href=_0;
+        a.rel='noopener';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      });
+    })();
+  </script>
+</body>
+</html>
